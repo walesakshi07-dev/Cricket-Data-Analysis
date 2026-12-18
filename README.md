@@ -1,110 +1,28 @@
-# 🤖 Offline GenAI Chatbot – AI Teaching Assistant
+# Cricket Data Analysis
 
-## 📌 Project Overview
+## Project Overview
+This project focuses on analyzing cricket data using Python. It includes data cleaning, exploration, analysis, and visualization to understand cricket-related insights.
 
-This project is an Offline Generative AI Chatbot developed using the **SmolLM2-360M-Instruct** pretrained language model from Hugging Face.
-
-The chatbot works as an AI Teaching Assistant that answers user questions and explains concepts in simple English with examples.
-
-It uses Python, PyTorch, and Hugging Face Transformers to generate responses locally on a CPU.
-
-## 🎯 Project Objectives
-
-- Build an AI-powered teaching assistant.
-- Generate answers using a pretrained language model.
-- Explain technical concepts in simple English.
-- Maintain conversation history.
-- Run the chatbot locally without requiring an internet connection after downloading the model.
-
-## 🛠️ Technologies Used
-
+## Technologies Used
 - Python
-- PyTorch
-- Hugging Face Transformers
-- SmolLM2-360M-Instruct
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
 - Jupyter Notebook
 
-## ⚙️ Features
+## Project Files
+- `Cricket_Project_.ipynb` – Contains Python code and data analysis.
+- `cricket-data.csv` – Dataset used for analysis.
 
-- AI-powered question answering.
-- Simple English explanations.
-- Context-aware conversation using chat history.
-- Local model loading.
-- CPU-based execution.
-- `/reset` command to clear conversation history.
-- `/exit` command to stop the chatbot.
+## Key Activities
+- Data Loading
+- Data Cleaning
+- Data Analysis
+- Data Visualization
 
-## 📂 Project Structure
+## Tools
+Jupyter Notebook
 
-```text
-AI-Teaching-Assistant/
-│
-├── AI_Project.ipynb
-├── README.md
-└── requirements.txt
-```
-
-## 📥 Installation and Setup
-
-**Step 1: Clone the repository**
-
-```bash
-git clone https://github.com/Sakshi-Terdale/AI-Teaching-Assistant.git
-```
-
-**Step 2: Navigate to the project folder**
-
-```bash
-cd AI-Teaching-Assistant
-```
-
-**Step 3: Install dependencies**
-
-```bash
-pip install torch --index-url https://download.pytorch.org/whl/cpu
-pip install transformers
-```
-
-**Step 4: Open Jupyter Notebook**
-
-```bash
-jupyter notebook
-```
-
-**Step 5: Run the notebook**
-
-Open `AI_Project.ipynb` and execute the cells sequentially.
-
-The pretrained model is downloaded from Hugging Face during the initial setup and saved locally.
-
-## 🧠 Model Information
-
-- Model Name: SmolLM2-360M-Instruct
-- Model Source: Hugging Face
-- Model Type: Instruction-tuned Language Model
-- Execution: Local CPU
-
-## 💡 Example Use Cases
-
-- Learning Generative AI concepts.
-- Understanding Machine Learning.
-- Getting simple explanations of technical topics.
-- Asking educational questions.
-
-## 🚀 Future Improvements
-
-- Develop a web-based chatbot interface.
-- Add voice input and output.
-- Improve conversation memory.
-- Add support for multiple languages.
-
-## 👩‍💻 Author
-
-**Sakshi Terdale**
-
-GitHub: https://github.com/Sakshi-Terdale
-
----
-
-⭐ If you find this project useful, feel free to explore and learn from it!
-
+## Author
+Sakshi Terdale

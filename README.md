@@ -25,4 +25,4 @@ This project focuses on analyzing cricket data using Python. It includes data cl
 Jupyter Notebook
 
 ## Author
-Sakshi Terdale
+Sakshi wale
